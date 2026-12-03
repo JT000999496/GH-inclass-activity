@@ -1,3 +1,3 @@
 # Programming-Fundamentals
-#
-Oliver: yeah me too
+# Python Programming In-Class Activity - Github
+
